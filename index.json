@@ -1,0 +1,14 @@
+{
+    "recipes": {
+        "gbtux/inertia-bundle": [
+            "0.0.1"
+        ]
+    },
+    "branch": "main",
+    "is_contrib": true,
+    "_links": {
+        "repository": "github.com/gbtux/recipes",
+        "origin_template": "{package}:{version}@github.com/gbtux/recipes:main",
+        "recipe_template": "https://api.github.com/repos/gbtux/recipes/contents/{package_dotted}.{version}.json"
+    }
+}

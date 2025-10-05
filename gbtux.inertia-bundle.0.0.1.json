@@ -1,0 +1,17 @@
+{
+    "manifests": {
+        "gbtux/inertia-bundle": {
+            "manifest": {
+                "bundles": {
+		    "Gbtux\\InertiaBundle\\GbtuxInertiaBundle": ["all"]
+                },
+                "copy-from-recipe": {
+		    "gbtux/inertia-bundle/templates/": "%CONFIG_DIR%/../templates/",
+    		    "gbtux/inertia-bundle/assets/": "%PUBLIC_DIR%/assets/",
+    		    "gbtux/inertia-bundle/src/": "%SRC_DIR%/"
+                }
+            },
+            "ref": "7405f3af1312d1f9121afed4dddef636c6c7ff00"
+        }
+    }
+}
